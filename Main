@@ -1,0 +1,10 @@
+OnlineOrdering
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+└── data/
+    └── menu.json
